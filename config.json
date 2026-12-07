@@ -67,7 +67,7 @@
                         "actions": [
                                 {
                                         "label": "",
-                                        "command": "hyprlock"
+                                        "command": "loginctl lock-session"
                                 },
                                 {
                                         "label": "",
@@ -82,7 +82,7 @@
                                 },
                                 {
                                         "label": "󰤁",
-                                        "command": "wlogout"
+                                        "command": "~/.config/hypr/scripts/logout_script.sh"
                                 }
                         ]
                 }
